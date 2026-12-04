@@ -50,7 +50,7 @@
 
 ## 個人開発
 
-- **Agentic AI Hackathon with Google Cloud（第5回）一次審査通過**：FAX の注文書を Gemini で読み、読み取りの根拠がある項目だけを自動で確定する AI エージェントを作りました。14日分のシミュレーションでは、人が確かめる項目の割合が51%から14%になりました。[概要記事](https://zenn.dev/takutoshuto/articles/0ba433ee0dbe33)
+- **Agentic AI Hackathon with Google Cloud（第5回）奨励賞**：FAX の注文書を Gemini で読み、読み取りの根拠がある項目だけを自動で確定する AI エージェントを作りました。14日分のシミュレーションでは、人が確かめる項目の割合が51%から14%になりました。[概要記事](https://zenn.dev/takutoshuto/articles/0ba433ee0dbe33)
 - **AtCoder Heuristic Contest 074（With AI 部門）**：初参加で532人中237位でした。
 - **WordPress のプラグイン**：ふりがな、住所の補完、のしとお届け日の指定を足す、日本の EC サイト向けのプラグインです。WordPress.org の審査を通って公開しています。
 
@@ -81,7 +81,6 @@
 
 <!--
 差し替えメモ:
-- ハッカソンのリポジトリを公開したら、個人開発の行にコードのリンクを足す（奨励賞の発表は 12/1）。
 - ピン留め（Customize your pins）は unified-order-model / gift-order-demo / social-post-agent / mail-triage-agent の順。
 - 2026-12-03 職務経歴書 v8 に合わせて書き直し（数字の見える化・SNS担当・家庭用ボット・AI の安全装置を外し、テストの件数と専門用語の並びを消した）。
 -->
